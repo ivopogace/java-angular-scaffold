@@ -4,7 +4,7 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { launch, resolveNpx } from "./launch.mjs";
 
-export const PACKAGE = "@playwright/mcp@0.0.84";
+export const PACKAGE = "@playwright/mcp@0.0.88";
 
 const DEFAULT_BROWSERS_ROOT = "/opt/pw-browsers";
 const CONTAINER_MARKERS = ["/.dockerenv", "/run/.containerenv"];

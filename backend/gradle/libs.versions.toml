@@ -1,7 +1,7 @@
 [versions]
-spring-boot = "4.1.2"
-spring-modulith = "2.1.2"
-jmolecules-bom = "2025.0.2"
+spring-boot = "4.2.1"
+spring-modulith = "2.2.0"
+jmolecules-bom = "2026.0.0"
 archunit = "1.5.1"
 jakarta-transaction = "2.0.1"
 

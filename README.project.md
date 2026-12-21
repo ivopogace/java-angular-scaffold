@@ -24,23 +24,23 @@ stay manual.
 | Component | Version | Pinned in | To bump |
 |---|---|---|---|
 | Java toolchain | `25` | `backend/build-logic/src/main/groovy/java-conventions.gradle` | edit `JavaLanguageVersion.of(…)` and the JDK your CI wrapper installs |
-| Gradle | `9.9.1` | `backend/gradle/wrapper/gradle-wrapper.properties` | `./gradlew wrapper --gradle-version <version>` from `backend/`, run twice |
-| Spring Boot | `4.1.2` | `backend/gradle/libs.versions.toml` | edit `spring-boot` |
-| Spring Modulith | `2.1.2` | `backend/gradle/libs.versions.toml` | edit `spring-modulith` |
-| jMolecules BOM | `2025.0.2` | `backend/gradle/libs.versions.toml` | edit `jmolecules-bom` |
+| Gradle | `9.9.4` | `backend/gradle/wrapper/gradle-wrapper.properties` | `./gradlew wrapper --gradle-version <version>` from `backend/`, run twice |
+| Spring Boot | `4.2.1` | `backend/gradle/libs.versions.toml` | edit `spring-boot` |
+| Spring Modulith | `2.2.0` | `backend/gradle/libs.versions.toml` | edit `spring-modulith` |
+| jMolecules BOM | `2026.0.0` | `backend/gradle/libs.versions.toml` | edit `jmolecules-bom` |
 | ArchUnit | `1.5.1` | `backend/gradle/libs.versions.toml` | edit `archunit` |
-| Postgres | `18-alpine` | `compose.yaml` | edit the image there and in `TestcontainersConfiguration` (the test keeps them equal); a new major needs `docker compose down -v` |
-| Node | `26.13.0` | `.nvmrc` | edit `.nvmrc`, then set npm to the version that Node bundles |
-| npm | `11.20.0` | `frontend/package.json` | edit `packageManager` |
-| Angular | `22.2.6` | `frontend/package.json` | `npx ng update @angular/core @angular/cli` from `frontend/` |
-| Angular Material | `22.2.7` | `frontend/package.json` | `npx ng update @angular/material` from `frontend/` |
-| Angular CLI | `22.2.7` | `frontend/package.json` | with Angular, above |
+| Postgres | `19-alpine` | `compose.yaml` | edit the image there and in `TestcontainersConfiguration` (the test keeps them equal); a new major needs `docker compose down -v` |
+| Node | `26.15.1` | `.nvmrc` | edit `.nvmrc`, then set npm to the version that Node bundles |
+| npm | `11.21.3` | `frontend/package.json` | edit `packageManager` |
+| Angular | `22.3.4` | `frontend/package.json` | `npx ng update @angular/core @angular/cli` from `frontend/` |
+| Angular Material | `22.3.4` | `frontend/package.json` | `npx ng update @angular/material` from `frontend/` |
+| Angular CLI | `22.3.2` | `frontend/package.json` | with Angular, above |
 | TypeScript | `6.0.3` | `frontend/package.json` | `npm install --save-exact typescript@<version>` within the range `@angular/compiler-cli` accepts; a new major comes with an Angular major's `ng update` |
-| Vitest | `5.1.0` | `frontend/package.json` | `npm install --save-exact vitest@<version> @vitest/coverage-v8@<version>` from `frontend/` |
-| Playwright | `1.65.1` | `frontend/package.json` | `npm install --save-exact @playwright/test@<version>` from `frontend/`, then `npx playwright install chromium` |
-| ESLint | `10.15.0` | `frontend/package.json` | `npm install --save-exact eslint@<version>` from `frontend/` |
-| Stylelint | `18.0.0` | `frontend/package.json` | `npm install --save-exact stylelint@<version>` from `frontend/` |
-| Playwright MCP | `0.0.84` | `scripts/mcp/playwright.mjs` | edit `PACKAGE` |
+| Vitest | `5.1.2` | `frontend/package.json` | `npm install --save-exact vitest@<version> @vitest/coverage-v8@<version>` from `frontend/` |
+| Playwright | `1.66.1` | `frontend/package.json` | `npm install --save-exact @playwright/test@<version>` from `frontend/`, then `npx playwright install chromium` |
+| ESLint | `10.17.0` | `frontend/package.json` | `npm install --save-exact eslint@<version>` from `frontend/` |
+| Stylelint | `18.2.0` | `frontend/package.json` | `npm install --save-exact stylelint@<version>` from `frontend/` |
+| Playwright MCP | `0.0.88` | `scripts/mcp/playwright.mjs` | edit `PACKAGE` |
 
 ## Commands
 
