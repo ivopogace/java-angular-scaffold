@@ -48,7 +48,7 @@
     "jsdom": "31.3.0",
     "postcss-scss": "4.0.9",
     "prettier": "3.10.3",
-    "stylelint": "18.2.0",
+    "stylelint": "18.3.0",
     "typescript": "6.0.3",
     "typescript-eslint": "8.76.0",
     "vitest": "5.1.2"
